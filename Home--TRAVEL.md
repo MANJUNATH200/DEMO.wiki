@@ -8,8 +8,12 @@
 * Jaipur
 * Kanyakumari
 1. goa
-1. Jaipur
-![Bike picture](https://www.technocrazed.com/wp-content/uploads/2015/12/bike-wallpaper-1.jpg)
+1. kanyakumari
+1. jaipur
 
 
+|Sl.No|Place|Day|
+|-----|-----|---|
+|1|Leh|Sunday|
+|2|manali|Monday|
 
